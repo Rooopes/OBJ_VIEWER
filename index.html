@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>OBJ Model List</title>
+  <link rel="stylesheet" href="./css/style.css" />
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <div id="sidebar">
+    <div id="sidebar-header">
+      <h2>Model List</h2>
+      <div id="search-box">
+        <input id="search-input" type="text" placeholder="搜索" />
+      </div>
+    </div>
+    <div id="model-list"></div>
+  </div>
+
+  <div id="resizer"></div>
+
+  <div id="viewport">
+    <button id="info-toggle-btn">INFO</button>
+    <button id="wireframe-toggle-btn">WIREFRAME</button>
+    <div id="info-panel"></div>
+    <div id="loading-tip">Loading…</div>
+  </div>
+
+  <div id="context-menu">
+    <div class="context-menu-item" data-action="copy">Copy</div>
+  </div>
+  <div id="toast"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
